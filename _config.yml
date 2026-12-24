@@ -1,0 +1,2 @@
+# GitHub Pages skips names starting with an underscore unless they are listed here
+include: ["_next", "_*.js", "__next*", "__PAGE__*"]
